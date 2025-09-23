@@ -76,4 +76,4 @@ else:
 mail.close()
 mail.logout()
 
-print(f"\n🎉 Все вложения за вчера сохранены в: {ATTACHMENTS_DIR}")
+print(f"\n Все вложения за вчера сохранены в: {ATTACHMENTS_DIR}")
